@@ -1,5 +1,3 @@
-**João Vitor Viegas Rêgo**
-
 Todo projeto do Fastfeet (tanto aplicativo mobile, gestor web ou APIs) devem ter três branches:
 
 1. **master**  - branch principal do projeto e somente ela poderá ser realizada o deploy tanto para o back-end quanto para front-end. Em hipótese alguma, deverá ser desenvolvido em cima dessa branch, e sim, somente realizar pull da branch de homologação. Essa branch deverá ser utilizada apenas em ambientes de produção.
